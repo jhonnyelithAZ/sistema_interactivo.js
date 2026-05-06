@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"> <!-- Codificación para tildes y ñ -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Responsive móvil -->
+  <title>Sistema Interactivo de Mensajes</title>
+  <style>
+    /* CSS mínimo para que se vea decente */
+    body {
+      font-family: system-ui, sans-serif;
+      background: #FFF5E1;
+      color: #2A1F15;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+    }
+    .contenedor {
+      background: white;
+      padding: 2rem;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    h1 { color: #8B4513; }
+    button {
+      background: #8B4513;
+      color: white;
+      border: none;
+      padding: 1rem 2rem;
+      font-size: 1rem;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    button:hover { background: #6B4423; }
+  </style>
+</head>
+<body>
+  <div class="contenedor">
+    <h1>Sistema Interactivo</h1>
+    <p>Presiona el botón para iniciar la prueba</p>
+    <button id="btnIniciar">Iniciar Programa</button>
+  </div>
+
+  <!-- Script externo: se ejecuta cuando carga la página -->
+  <script src="sistema_interactivo.js"></script>
+</body>
+</html>
